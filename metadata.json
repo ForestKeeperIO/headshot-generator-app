@@ -1,0 +1,5 @@
+{
+  "name": "AI Headshot Generator",
+  "description": "Upload at least three photos of yourself, describe your ideal outfit and background, and let AI generate a professional headshot for your LinkedIn profile or resume.",
+  "requestFramePermissions": []
+}
